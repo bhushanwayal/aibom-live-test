@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: korelex/aibom@b1e588f9575081bf5ab61e1e872241758b2ace11
+      - uses: korelex/aibom@e69180b73cfeff096258d7c4b9e017b62e799791
         with:
           fail-on: ""  # empty: report only. high: fail the check on a high risk
           output: ${{ runner.temp }}/aibom-out
